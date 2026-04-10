@@ -1,0 +1,5 @@
+# Ignorar datos de MySQL
+mysql_data/
+
+# Ignorar archivos de configuración de VS Code
+.vscode/
